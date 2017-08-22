@@ -1,4 +1,4 @@
-# Disabling Self Collisions
+# Disabling Self-Collisions
 Self-collision needs to be disabled on certain links which contain meshes that will collide with other links. 
 
 This is done during robot generation by first adding every link to a custom collision channel that's reserved for the robot (currently using _ECC_GameTraceChannel1_). Next, for any link on which self-collision should be disabled, it must be specified in RRobot.cpp inside the CreateActorsFromNode class.
