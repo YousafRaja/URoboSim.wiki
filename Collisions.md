@@ -7,7 +7,7 @@ This is done during robot generation by first adding every link to a custom coll
 
 			`MeshComp->SetCollisionResponseToChannel(ECollisionChannel::ECC_GameTraceChannel1, ECollisionResponse::ECR_Ignore);``
 			``MeshComp->WeldTo(ParentComp);``
-		``}`
+		}`
 
 The above code disables collision on wheel, shoulder, arm and finger joints by setting them to ignore the robot's custom collision channel.
 
