@@ -1,0 +1,1 @@
+By default, the code which activates UE4's angular motors is commented out in RRobot.cpp. Enabling the angular motors can make the robot joints more rigid and less rag-doll like. However when the robot is being controlled by the ROS controller, then they should be disabled.
