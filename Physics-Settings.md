@@ -1,5 +1,5 @@
 # Enabling Substepping
-UE4 physics substepping must be enabled for more stable physics simulation. Information on how to do it can be found here (https://docs.unrealengine.com/latest/INT/Engine/Physics/Substepping/).
+UE4 physics substepping must be enabled for stable physics simulation. Information on how to do it can be found here (https://docs.unrealengine.com/latest/INT/Engine/Physics/Substepping/).
 
 # Substepping Components and Functions
 By default, the FPS (frames per second) will influence the physics simulation. For more accurate simulation and to enable the use of robot controllers which run at higher frequencies, scene rendering and physics simulation should be separated. This is done by implementing custom components which have their own substepping functions. Currently the RStaticMeshComponent provides an example of how this can be done. Note that there are a lot of functions which cannot be called from within the substep callback. Also note that only components that can have a rigid body can do substepping. More information on this can be found here (http://www.aclockworkberry.com/unreal-engine-substepping/).
