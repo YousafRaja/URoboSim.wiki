@@ -1,7 +1,7 @@
 This is the module for the newly added visual component of URoboSim which is found in the Editor Modes tab.
 
 # Enable UROSBridge
-TODO: (Optional) Integrate UROSBridge with URoboSimEd and use this to control whether or not to connect to the server. 
+TODO: (Optional) Integrate UROSBridge with URoboSimEd and use this check box to control whether or not to connect to the server. 
 
 # Enable AngularMotors
 This will basically use UE4's angular motors to keep all joints in place. Disabling this leads to a rag-doll like actor.
