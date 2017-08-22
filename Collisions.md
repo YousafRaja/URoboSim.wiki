@@ -1,9 +1,7 @@
 # Disabling Self-Collisions
 Self-collision needs to be disabled on certain links which contain meshes that will collide with other links. 
 
-This is done during robot generation by first adding every link to a custom collision channel that's reserved for the robot (currently using _ECC_GameTraceChannel1_). Next, for any link on which self-collision should be disabled, it must be specified in RRobot.cpp inside the CreateActorsFromNode class.
-
-In the case of the pr2, self-collision is disabled for the wheel, shoulder, arm and finger joints by setting them to ignore the robot's custom collision channel.
+This is done during robot generation by first adding every link to a custom collision channel that's reserved for the robot (currently using _ECC_GameTraceChannel1_). In the case of the pr2, self-collision is disabled for the wheel, shoulder, arm and finger joints by setting them to ignore the robot's custom collision channel. The links to filter out can be set in URoboSimEd (the visual interface for URoboSim).
 
 # URDF Collision Tags
 At the moment, the URDF parser has been modified to ignore all collision tags and only use the visual tags when creating the robot. Part of the issue is that unreal does not have cylinder as a primitive and can only use complex mesh collisions on a static object. 
