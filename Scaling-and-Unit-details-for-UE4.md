@@ -1,6 +1,6 @@
 For importing URDF joint locations, all values had to be scaled by 100.
 
-Some more details on units:
+Some more details on UE4 units:
 
 * weight: kilograms
 * distance: centimeters
