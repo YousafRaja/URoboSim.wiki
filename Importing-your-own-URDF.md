@@ -1,4 +1,4 @@
-This is just a quick start guide on what needs to be done in order to bring in your robot into UE4 using URoboSim.
+This is just a quick start guide on what needs to be done in order to bring in your own URDF robot into UE4 using URoboSim.
 
 # Bringing the robot into UE4
 1. Convert all your .stl and .dae files into .fbx.
