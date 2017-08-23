@@ -8,7 +8,7 @@ One might find it useful to change a variable at runtime that is not part of URo
 
 	`//Enable UROSBridge-----------------`
 
-3. Change the labels and their descriptions. 
+3. Change the labels, descriptions and comments. 
 
 4. Inside Locals, create a new function depending on if you want to implement a checkbox, button, etc. In this case I can start with SetUROSBridge.
 
