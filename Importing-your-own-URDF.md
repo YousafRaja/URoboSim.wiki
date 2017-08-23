@@ -10,5 +10,5 @@ This is just a quick start guide on what needs to be done in order to bring in y
 7. Drag the robot into the game world (again may take a few seconds).
 
 # Tuning parameters
-8. If you haven't already, make sure physics substepping is enabled. (Edit->Project Settings->Engine->Physics->Framerate, enable Substepping and see what Max Substep Delta Time works best, will probably want the lowest and you can probably leave Max Substeps unchanged).
+8. Most likely you will want to make sure physics substepping is enabled. (Edit->Project Settings->Engine->Physics->Framerate, enable Substepping and see what Max Substep Delta Time works best, will probably want the lowest and you can probably leave Max Substeps unchanged).
 9. Next if you notice some crazy physics behavior as soon as the game starts, this is likely caused by some meshes colliding with each other. Click on your robot inside the World Outliner window, then click on Details. You can see all the Links that make your robot under the Map category and also the full structure of the robot underneath Add Component. Once you have an idea of which links might be causing trouble, you can include them in the Collision Filter in the URoboSimEd tab (part of the Modes window). After clicking "Save Collision Filter", again drag your robot from the Content Browser into the world and see if the issue is resolved.
