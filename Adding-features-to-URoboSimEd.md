@@ -6,7 +6,7 @@ One might find it useful to change a variable at runtime that is not part of URo
 
 2. Copy/paste one of the code blocks inside URoboSimEdModeToolkit. Note that the order of these code blocks determines the order in which they will appear in the editor. I needed a checkbox so I copied the code block for another checkbox that started like this:
 
-	`//Enable UROSBridge-----------------'
+	`//Enable UROSBridge-----------------`
 
 3. Change the labels and their descriptions. 
 
