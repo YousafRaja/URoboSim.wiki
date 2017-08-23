@@ -7,27 +7,10 @@ One might find it useful to change a variable at runtime that is not part of URo
 2. Copy/paste one of the code blocks inside URoboSimEdModeToolkit. Note that the order of these code blocks determines the order in which they will appear in the editor. I needed a checkbox so I copied another checkbox:
 
 	`//Enable UROSBridge-----------------`
-			`+ SVerticalBox::Slot()`
-		`.AutoHeight()`
-		`.HAlign(HAlign_Center)`
-		`.Padding(5)`
-		`[`
-			`SNew(SHorizontalBox)`
-			`+ SHorizontalBox::Slot()`
-		`.AutoWidth()`
-		`.Padding(10)`
-		`[`
-			`SNew(STextBlock)`
-			`.Text(LOCTEXT("EnableUROSBridgeLabel", "Enable UROSBridge"))`
-		`]`
-	`+ SHorizontalBox::Slot()`
-		`[`
-			`SNew(SCheckBox)`
-			`.ToolTipText(LOCTEXT("EnableUROSBridgeToolTip", "If enabled, will try to connect to a server once game starts."))`
-		`.IsChecked(ECheckBoxState::Unchecked)`
-		`.OnCheckStateChanged_Static(&Locals::SetUROSBridge)`
-		`]`
-		`]`
+		.
+                .
+                .
+         //--------------------------------------`
 
 3. Change the labels and their descriptions. 
 
@@ -50,7 +33,7 @@ One might find it useful to change a variable at runtime that is not part of URo
 
 7. Now going into RRobot.cpp, in the constructor, we can initialize this value. 
 
-`		bEnableUROSBridge = placeHolder.bEnableUROSBridge;`
+`	bEnableShapeCollisions = placeHolder.bEnableShapeCollisions;`
 
 8. Now this value can be referenced anywhere inside RRobot.cpp. 
 
