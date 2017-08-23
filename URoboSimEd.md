@@ -7,7 +7,7 @@ TODO: (Optional) Integrate UROSBridge with URoboSimEd and use this check box to 
 With the pr2, almost every shape in the URDF was colliding with meshes so they had to be disabled. However there are simpler robots which are nothing but shapes. To support both types, this option was added. If enabled, the collision for shapes will not be ignored.
 
 ###  Enable AngularMotors
-This will basically use UE4's angular motors to keep all joints in place. Disabling this leads to a rag-doll like actor. Note that by default the pr2's right shoulder has been rotated up to give an example of how angular motors can be given a target rotation.
+This will basically use UE4's angular motors to keep all joints in place. Disabling this leads to a rag-doll like actor. Note that by default the pr2's right shoulder joint has been slightly rotated up to give an example of how angular motors can be given a target rotation.
 
 ###  Enable Collision Tags
 This will allow the parser to also use information from collision tags within the URDF. By default this had to be disabled since it was causing issues.
