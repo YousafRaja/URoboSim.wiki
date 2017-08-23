@@ -52,3 +52,8 @@ This is a quick tutorial on how new features can be added to URoboSimEd. I will 
 
 `		bEnableUROSBridge = placeHolder.bEnableUROSBridge;`
 
+8. Now this value can be referenced anywhere inside RRobot.cpp. 
+
+`if (!bEnableShapeCollisions) {`
+			`ShapeComp->SetCollisionResponseToAllChannels(ECollisionResponse::ECR_Ignore);`
+		`}`
