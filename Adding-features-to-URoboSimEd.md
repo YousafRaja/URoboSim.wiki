@@ -1,4 +1,4 @@
-This is a quick tutorial on how new features can be added to URoboSimEd. I will show how the Enable Shape Collision check box was added.
+One might find it useful to change a variable at runtime that is not part of URoboSimEd. This is a quick tutorial on how new features can be added to URoboSimEd. I will show how the Enable Shape Collision check box was added.
 
 1. Add a new variable in URoboSimEd.h:
 
