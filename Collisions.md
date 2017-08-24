@@ -14,5 +14,6 @@ Since URoboSim currently ignores mesh collision tags in the URDF, it is relying 
 1. Rename the cylinder to UCX_wheel_M_mod. It has to follow this naming convention of UCX_[name of imported fbx].
 1. Reshape the UCX_wheel_M_mod to be the desired shape for collisions.
 1. Save and export
+
 To verify: Drag the FBX into UE4 and double click on it to open the FBX editor window. Click on Collision->Simple collision and you should see a green outline of the newly added custom collision.
 
