@@ -1,4 +1,4 @@
-Since URoboSim currently ignores mesh collisions, it is relying on UE4 to generate custom collisions when the mesh is imported. Most of the time this works out fine but if for example you have a mesh of a wheel, the collision that UE4 generates will likely not be sufficient. In this case one needs to add a custom collision shape to the wheel's fbx. This is how it was done for the pr2's wheel with Blender.
+Since URoboSim currently ignores mesh collision tags in the URDF, it is relying on UE4 to generate collisions when the mesh is imported. Most of the time this works out fine but if for example you have a mesh of a wheel, the collision that UE4 generates will likely not be sufficient. In this case one needs to add a custom collision shape to the wheel's fbx. This is how it was done for the pr2's wheel with Blender.
 
 1. File->Import->FBX, select pr2's wheel fbx file
 2. Create->Cylinder
